@@ -94,4 +94,3 @@ src/           React frontend, pages, and components
 ```
 
 For backend configuration and API details, see [backend/README.md](backend/README.md).
-
